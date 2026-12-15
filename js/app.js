@@ -106,6 +106,7 @@
           reveal(app);
           $$('.nav a').forEach((a) => a.classList.toggle('active', a.getAttribute('href') === '#/' + path + (q.toString() ? '?' + q : '')));
           closeMenu();
+          closeDrawer();
         };
         const cur = $('.page', app);
         if (cur && !first) { cur.classList.add('out'); setTimeout(swap, 220); } else swap();
@@ -521,6 +522,7 @@
           <h1 class="h2" style="margin-top:12px">Monte o <em>seu</em> jaleco</h1>
           <div class="steps" id="steps" role="tablist"></div>
           <div id="pane"></div>
+          <p class="cfg-note-m">A prévia é um croqui ilustrativo para conferência das escolhas. Nossa equipe confere cada personalização antes da produção.</p>
           <div class="cfg-foot">
             <div class="tot" id="tot"></div>
             <div style="display:flex;gap:8px">
@@ -563,7 +565,7 @@
           if (step === 2 && cfg.emb.enabled) view = cfg.emb.position === 'costas' ? 'back' : 'front';
           drawSteps(); drawPane(); refresh(true);
           const st = $('#steps', root);
-          const y = innerWidth < 1080 ? st.getBoundingClientRect().top + scrollY - hdr.offsetHeight - 12 : 0;
+          const y = innerWidth <= 1080 ? st.getBoundingClientRect().top + scrollY - hdr.offsetHeight - $('.cfg-stage', root).offsetHeight - 8 : 0;
           if (Math.abs(scrollY - y) > 40) window.scrollTo({ top: y, behavior: 'smooth' });
         };
 
