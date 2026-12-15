@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jalecos Karol Silva · Moda Branca</title>
+  <meta name="description" content="Jalecos profissionais com bordados e golas personalizados. Moda branca feita sob encomenda, com envio para todo o Brasil.">
+  <meta name="theme-color" content="#f8f3ee">
+  <!-- Em produção, servir com cabeçalhos de segurança (CSP, HSTS etc.). Ver ARQUITETURA.md -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self' https://viacep.com.br; frame-ancestors 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23f8f3ee'/%3E%3Cpath d='M16 7l6 6-6 12-6-12z' fill='none' stroke='%23c4907f' stroke-width='1.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#app">Pular para o conteúdo</a>
+
+  <div class="demo-bar" role="note">
+    <span>Versão de demonstração</span><span class="dot"></span><span>Preços e prazos ilustrativos</span><span class="dot"></span><span>Nenhum pagamento é processado</span>
+  </div>
+
+  <header class="hdr" id="hdr">
+    <div class="hdr-in">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+      </button>
+      <nav class="nav nav-l" aria-label="Principal">
+        <a href="#/loja" data-nav="loja">Loja</a>
+        <a href="#/loja?cat=brancos">Brancos</a>
+        <a href="#/loja?cat=coloridos">Coloridos</a>
+        <a href="#/personalizar/aurora" data-nav="personalizar">Personalize</a>
+      </nav>
+      <a href="#/" class="logo" aria-label="Karol Silva — página inicial">
+        <span class="logo-name">Karol Silva</span>
+        <svg class="logo-gem" viewBox="0 0 20 16" aria-hidden="true"><path d="M2 5l3-4h10l3 4-8 10z M2 5h16 M7 1l3 14 3-14 M5 1l2 4 3-4 3 4 2-4" fill="none" stroke="currentColor" stroke-width=".9" stroke-linejoin="round"/></svg>
+        <span class="logo-sub">Moda Branca</span>
+      </a>
+      <nav class="nav nav-r" aria-label="Institucional">
+        <a href="#/sobre">A marca</a>
+        <a href="#/contato">Contato</a>
+      </nav>
+      <div class="hdr-actions">
+        <a class="icon-btn" href="#/loja" aria-label="Buscar produtos">
+          <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.3" fill="none"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.3"/></svg>
+        </a>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Abrir sacola">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 8h14l-1 12H6z M9 8V6a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linejoin="round"/></svg>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true">
+    <nav>
+      <a href="#/">Início</a>
+      <a href="#/loja">Loja</a>
+      <a href="#/loja?cat=brancos">Brancos</a>
+      <a href="#/loja?cat=coloridos">Coloridos</a>
+      <a href="#/loja?cat=estampados">Estampados</a>
+      <a href="#/loja?cat=scrubs">Pijamas cirúrgicos</a>
+      <a href="#/personalizar/aurora">Personalize seu jaleco</a>
+      <a href="#/sobre">A marca</a>
+      <a href="#/contato">Contato</a>
+    </nav>
+  </div>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="ftr">
+    <div class="ftr-top wrap">
+      <div class="ftr-brand">
+        <div class="logo logo-ftr"><span class="logo-name">Karol Silva</span><span class="logo-sub">Moda Branca</span></div>
+        <p>Jalecos profissionais com bordados e golas personalizados. Produção própria sob encomenda e envio para todo o Brasil.</p>
+        <a class="ig-link" href="https://www.instagram.com/jalecos.karolsilva/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor"/></svg>
+          @jalecos.karolsilva
+        </a>
+      </div>
+      <div>
+        <h4>Loja</h4>
+        <a href="#/loja?cat=brancos">Jalecos brancos</a>
+        <a href="#/loja?cat=coloridos">Jalecos coloridos</a>
+        <a href="#/loja?cat=estampados">Estampados</a>
+        <a href="#/loja?cat=scrubs">Pijamas cirúrgicos</a>
+        <a href="#/loja?cat=masculinos">Masculinos</a>
+      </div>
+      <div>
+        <h4>Ajuda</h4>
+        <a href="#/politicas/trocas">Trocas e devoluções</a>
+        <a href="#/politicas/entrega">Política de entrega</a>
+        <a href="#/politicas/personalizados">Produtos personalizados</a>
+        <a href="#/contato">Fale conosco</a>
+        <a href="#/sobre">Perguntas frequentes</a>
+      </div>
+      <div>
+        <h4>Privacidade</h4>
+        <a href="#/politicas/privacidade">Política de privacidade</a>
+        <a href="#/politicas/cookies">Política de cookies</a>
+        <a href="#/politicas/termos">Termos de uso</a>
+        <a href="#/privacidade">Seus dados (LGPD)</a>
+        <button class="linklike" id="cookiePrefs" type="button">Preferências de cookies</button>
+      </div>
+    </div>
+    <div class="ftr-pay wrap">
+      <div class="pay-icons" aria-label="Formas de pagamento">
+        <span class="pay">PIX</span><span class="pay">Cartão de crédito</span>
+      </div>
+      <div class="secure"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M7 11V8a5 5 0 0110 0v3M5 11h14v10H5z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg> Compra protegida · conexão HTTPS</div>
+    </div>
+    <div class="ftr-legal wrap">
+      <span>© <span id="year"></span> Karol Silva Moda Branca · CNPJ [a informar] · Endereço [a informar]</span>
+      <a href="#/admin">Painel administrativo</a>
+    </div>
+  </footer>
+
+  <!-- Sacola lateral -->
+  <div class="drawer-bg" id="drawerBg"></div>
+  <aside class="drawer" id="drawer" aria-label="Sacola de compras" aria-hidden="true">
+    <div class="drawer-hd">
+      <h3>Sua sacola</h3>
+      <button class="icon-btn" id="drawerClose" aria-label="Fechar sacola"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.3"/></svg></button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-ft" id="drawerFt"></div>
+  </aside>
+
+  <!-- Consentimento de cookies (LGPD) -->
+  <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
+    <p>Usamos cookies essenciais para o funcionamento da loja (como manter sua sacola). Com a sua permissão, também usaríamos cookies de análise e marketing. <a href="#/politicas/cookies">Saiba mais</a></p>
+    <div class="cookie-opts" id="cookieOpts" hidden>
+      <label><input type="checkbox" checked disabled> Essenciais (sempre ativos)</label>
+      <label><input type="checkbox" id="ckAnalytics"> Análise de navegação</label>
+      <label><input type="checkbox" id="ckMarketing"> Marketing</label>
+    </div>
+    <div class="cookie-btns">
+      <button class="btn btn-ghost btn-sm" id="ckEssential" type="button">Somente essenciais</button>
+      <button class="btn btn-ghost btn-sm" id="ckCustomize" type="button">Personalizar</button>
+      <button class="btn btn-dark btn-sm" id="ckAll" type="button">Aceitar todos</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js?v=5"></script>
+  <script src="js/flat.js?v=5"></script>
+  <script src="js/store.js?v=5"></script>
+  <script src="js/app.js?v=5"></script>
+</body>
+</html>
